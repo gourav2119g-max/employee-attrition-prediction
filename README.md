@@ -106,7 +106,7 @@ The model was evaluated using:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Gourav Dhiman**
 
 University Assignment – Machine Learning Project
 
